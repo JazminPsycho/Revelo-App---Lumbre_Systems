@@ -1,0 +1,10 @@
+{
+  "name": "relevo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI local de Lumbre Systems para respaldar y recuperar una app",
+  "bin": { "relevo": "./relevo.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
